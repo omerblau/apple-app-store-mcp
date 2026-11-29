@@ -1,0 +1,53 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "type",
+          "name",
+          "appId",
+          "developer",
+          "rating",
+          "ratingCount",
+          "price"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "type": {
+            "label": "Type",
+            "format": "text"
+          },
+          "name": {
+            "label": "App / Title",
+            "format": "text"
+          },
+          "appId": {
+            "label": "App ID",
+            "format": "text"
+          },
+          "developer": {
+            "label": "Developer / Author",
+            "format": "text"
+          },
+          "rating": {
+            "label": "Rating",
+            "format": "number"
+          },
+          "ratingCount": {
+            "label": "Ratings",
+            "format": "number"
+          },
+          "price": {
+            "label": "Price",
+            "format": "number"
+          }
+        }
+      }
+    }
+  }
+}
