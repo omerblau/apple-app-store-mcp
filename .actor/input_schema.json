@@ -8,15 +8,25 @@
       "type": "string",
       "description": "Choose reviews (customer reviews for appIds), lookup (app metadata), or search (search apps by term).",
       "editor": "select",
-      "enum": ["reviews", "lookup", "search"],
-      "default": "reviews"
+      "enum": [
+        "reviews",
+        "lookup",
+        "search"
+      ],
+      "default": "reviews",
+      "prefill": "reviews"
     },
     "appIds": {
       "title": "App Store IDs",
       "type": "array",
       "description": "Numeric Apple App Store IDs (e.g. [\"1232780281\"] for Notion).",
       "editor": "stringList",
-      "default": ["1232780281"]
+      "default": [
+        "1232780281"
+      ],
+      "prefill": [
+        "1232780281"
+      ]
     },
     "searchTerm": {
       "title": "Search Term (for search mode)",
@@ -37,7 +47,10 @@
       "type": "string",
       "description": "Sort customer reviews by mostrecent or mosthelpful.",
       "editor": "select",
-      "enum": ["mostrecent", "mosthelpful"],
+      "enum": [
+        "mostrecent",
+        "mosthelpful"
+      ],
       "default": "mostrecent"
     },
     "maxPages": {
@@ -46,7 +59,8 @@
       "description": "Number of RSS review pages (up to 50 reviews per page, max 10 pages per app).",
       "minimum": 1,
       "maximum": 10,
-      "default": 2
+      "default": 2,
+      "prefill": 1
     },
     "maxResults": {
       "title": "Max Results",
@@ -54,7 +68,8 @@
       "description": "Maximum total items to return.",
       "minimum": 1,
       "maximum": 2000,
-      "default": 100
+      "default": 100,
+      "prefill": 10
     }
   }
 }
