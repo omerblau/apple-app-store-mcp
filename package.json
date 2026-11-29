@@ -1,0 +1,14 @@
+{
+  "name": "apple-app-store-mcp",
+  "version": "1.0.0",
+  "description": "Apple App Store Metadata, Search & Reviews Scraper and MCP Tool using official iTunes JSON APIs (zero proxy).",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/appstore.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}

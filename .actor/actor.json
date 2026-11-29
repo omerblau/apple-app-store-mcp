@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "apple-app-store-mcp",
+  "version": "1.0",
+  "title": "Apple App Store & Reviews Scraper (Zero Proxy)",
+  "description": "Extract Apple App Store app metadata, keyword search rankings, and customer reviews (1-5 stars, version, author) via official iTunes JSON APIs.",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512
+}

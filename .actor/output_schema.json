@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Apple App Store Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "App Store Reviews / Metadata Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
